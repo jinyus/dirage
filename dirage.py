@@ -1,8 +1,5 @@
 #! /usr/bin/env python3
 
-# wrapper around age cli tool to conveniently encrypt and decrypt
-# folders by adding the files to a tarball then running the age tool on it
-
 
 import os
 import sys
